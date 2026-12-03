@@ -1,10 +1,11 @@
 import { Check, Mail, MessageCircle } from "lucide-react";
 import { AnimatedGlyph } from "./animated-glyph";
-import { EnquiryForm } from "./enquiry-form";
+import type { ReactNode } from "react";
 import { CONTACT_EMAIL, FORM_ANCHOR, WHATSAPP_NUMBER } from "@/config/site";
 
 /** The enquiry form section: night theme, the small banyan grows once more. Used on "/" and "/contact". */
-export function FinalCta({ variant = "home" }: { variant?: "home" | "contact" }) {
+/** `form` is passed in so the home page does not bundle the form code (see LazyEnquiryForm). */
+export function FinalCta({ variant = "home", form }: { variant?: "home" | "contact"; form: ReactNode }) {
   const isContact = variant === "contact";
   const Heading = isContact ? "h1" : "h2";
   return (
@@ -78,7 +79,7 @@ export function FinalCta({ variant = "home" }: { variant?: "home" | "contact" })
           )}
         </div>
         <div data-reveal style={{ ["--i" as string]: 2 }}>
-          <EnquiryForm source={variant} />
+          {form}
         </div>
       </div>
     </section>

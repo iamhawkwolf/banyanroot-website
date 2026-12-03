@@ -60,6 +60,8 @@ test("a visitor can send an enquiry and it reaches the Google Form with every fi
 
 test("the form on the home page works too", async ({ page }) => {
   await page.goto("/");
+  // The home page loads the form when the visitor gets near it, so scroll there first.
+  await page.locator("#enquire").scrollIntoViewIfNeeded();
   const form = page.getByRole("form", { name: "Enquiry form" });
   await form.scrollIntoViewIfNeeded();
   await fillForm(page);

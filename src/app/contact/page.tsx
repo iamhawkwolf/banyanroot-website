@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { EnquiryForm } from "@/components/enquiry-form";
 import { FinalCta } from "@/components/final-cta";
 
 export const metadata: Metadata = {
@@ -9,5 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
-  return <FinalCta variant="contact" />;
+  return <FinalCta variant="contact" form={<EnquiryForm source="contact" />} />;
 }

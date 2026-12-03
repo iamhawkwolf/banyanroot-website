@@ -47,8 +47,8 @@ Last updated: 3 Dec 2026.
 | W22 | Vitest: form schema, Google payload, `sendLead`, lead route | done |
 | W23 | Playwright smoke test of the enquiry flow (against a local mock of Google) | done |
 | W24 | Accessibility, reduced-motion and keyboard-only pass | partly (automated and scripted checks done; owner's manual pass in `docs/test-checklist.md`) |
-| W25 | Lighthouse on mobile (numbers reported in the hand-over message) | done |
-| W26 | `docs/lead-setup.md`, README, owner to-do list | done |
+| W25 | Lighthouse on mobile | partly (Performance 91, Accessibility 100, SEO 100, CLS 0; simulated LCP 3.5 s misses the 2.5 s target, re-measure on the Vercel preview. See `docs/test-checklist.md`) |
+| W26 | `docs/lead-setup.md`, `docs/test-checklist.md`, README, `.env.example`, owner to-do list | done |
 | W27 | Real end-to-end test: a lead lands in the Google Sheet and the notification email arrives | blocked until the owner creates the Form (owner must confirm receipt) |
 | W28 | Preview deploy on Vercel | blocked: needs the owner's Vercel login |
 | W29 | Production deploy | blocked: only after the owner says yes |
@@ -64,4 +64,5 @@ Last updated: 3 Dec 2026.
 7. Confirm the privacy page facts: retention period, legal name, address, deletion contact. Have a lawyer read it.
 8. Supply real testimonials and client names when you have them (placeholder component is `ProofPlaceholder`).
 9. Check the live demo wording: the demo now shows "Import from a file" on Candidates and People, while the brief says there is no spreadsheet import. The site follows the brief. Tell me if that has changed.
-10. Domain: when you have one, set `NEXT_PUBLIC_SITE_URL`; later move the app to `app.<domain>` and change `APP_URL`.
+10. Push to GitHub: this session could not push to `iamhawkwolf/banyanroot-website` (no push access for the connected account). The work is committed locally; push it from the unzipped project, or give the Claude GitHub App access to that repository and ask again.
+11. Domain: when you have one, set `NEXT_PUBLIC_SITE_URL`; later move the app to `app.<domain>` and change `APP_URL`.

@@ -4,6 +4,7 @@ import { DemoBand } from "@/components/demo-band";
 import { FaqSection } from "@/components/faq-section";
 import { FeaturesBento } from "@/components/features-bento";
 import { FinalCta } from "@/components/final-cta";
+import { LazyEnquiryForm } from "@/components/lazy-enquiry-form";
 import { Hero } from "@/components/hero";
 import { JsonLd } from "@/components/json-ld";
 import { PlatformScroll } from "@/components/platform-scroll";
@@ -58,7 +59,7 @@ export default function Home() {
       <ProofPlaceholder />
       <PricingTeaser />
       <FaqSection />
-      <FinalCta />
+      <FinalCta form={<LazyEnquiryForm source="home" />} />
     </>
   );
 }
