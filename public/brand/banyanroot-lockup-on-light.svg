@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" width="880" height="192">
+  <!-- Mark + wordmark for light backgrounds. The wordmark is live text in Inter 600; convert it to outlines in the design tool before using this file outside the website. -->
+  <image href="banyanroot-mark.svg" x="0" y="0" width="48" height="48"/>
+  <text x="60" y="32" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="-0.6" fill="#060b0b">Banyan<tspan fill="#1463c8">root</tspan></text>
+</svg>
