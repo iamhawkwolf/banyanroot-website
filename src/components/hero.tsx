@@ -1,10 +1,9 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 import { AnimatedGlyph } from "./animated-glyph";
 import { BrowserFrame } from "./browser-frame";
 import { HeroParallax } from "./hero-parallax";
 import { Magnetic } from "./magnetic";
-import { APP_URL, FORM_ANCHOR } from "@/config/site";
+import { FORM_ANCHOR } from "@/config/site";
 import { SHOTS } from "@/config/content";
 
 export function Hero() {
@@ -35,16 +34,9 @@ export function Hero() {
                   Book a walkthrough
                 </Link>
               </Magnetic>
-              <Magnetic>
-                <a href={APP_URL} target="_blank" rel="noopener" className="btn btn-ghost-dark w-full sm:w-auto">
-                  Try the live demo
-                  <ArrowUpRight size={18} aria-hidden="true" />
-                  <span className="sr-only">(opens in a new tab)</span>
-                </a>
-              </Magnetic>
             </div>
             <p className="hero-in mt-4 text-sm !text-white/60" style={{ ["--d" as string]: 460 }}>
-              No sign-up for the demo: choose Explore as Admin.
+              Tell us about your consultancy and we will show you the product.
             </p>
           </div>
 
@@ -64,7 +56,7 @@ export function Hero() {
             <BrowserFrame shot={SHOTS.dashboard} priority sizes="(min-width: 1200px) 1080px, 100vw" />
           </div>
           <p className="mt-5 text-center text-sm !text-white/60">
-            The real product, with sample data. Tap &ldquo;Try the live demo&rdquo; to click around.
+            The real product, with sample data.
           </p>
         </div>
       </HeroParallax>

@@ -1,6 +1,6 @@
 /**
  * Page copy and facts. Every product claim here comes from docs/kit/ (features-and-workflows.md,
- * pricing.md section 8, demo-script.md) or from what the live demo shows.
+ * pricing.md section 8, demo-script.md) or from what the product screens show.
  * Rules: no invented proof, not "AI", no head-office roll-up, no mobile app, no spreadsheet import.
  */
 
@@ -164,7 +164,7 @@ export const FAQ = [
   {
     q: "Can I import my existing candidates?",
     a: "You can upload resumes in bulk through the Candidates tab. There is no spreadsheet import yet, and we would rather say so than promise it. Ask us about your file and we will tell you honestly what is possible today.",
-    flag: "Live demo currently shows an “Import from a file” button. Owner to confirm.",
+    flag: "The product currently shows an “Import from a file” button. Owner to confirm.",
   },
   {
     q: "What does setup cost?",
@@ -204,7 +204,7 @@ export const PROPOSED_TERMS = [
 
 /* ---------- Demo band: product facts, not customer statistics ---------- */
 export const PRODUCT_FACTS = [
-  { value: 3, label: "ways to explore the demo", detail: "Admin, Consultant and Client" },
+  { value: 3, label: "views of the product", detail: "Admin, Consultant and Client" },
   { value: 6, label: "stages from Submitted to Joined", detail: "or Rejected, tracked on every profile" },
   { value: 5, label: "statutory due-date calendars", detail: "PF, ESI, PT, TDS and LWF" },
 ] as const;

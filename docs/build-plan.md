@@ -14,7 +14,8 @@ Last updated: 3 Dec 2026.
 | Contact email and WhatsApp | Not supplied. Footer shows "Contact email coming soon" and the fallback links stay hidden until set. | `NEXT_PUBLIC_CONTACT_EMAIL`, `NEXT_PUBLIC_WHATSAPP_NUMBER` |
 | Show prices or "Talk to us" | **"Talk to us"**. Plan names and client and team limits only. | `NEXT_PUBLIC_SHOW_PRICES=true` |
 | Proposed price terms (annual, free months, extra seat, setup) | Hidden. | `NEXT_PUBLIC_SHOW_PROPOSED_TERMS=true` |
-| Domain | None yet. Every app link is one constant, `APP_URL`, in `src/config/site.ts`. | `NEXT_PUBLIC_SITE_URL` |
+| Live demo link | **None.** The site has no link to the demo app. The demo is given out personally to people who send the form (your instruction). | n/a |
+| Domain | None yet. | `NEXT_PUBLIC_SITE_URL` |
 | Client names and quotes | None. A marked placeholder appears on previews only. | `NEXT_PUBLIC_SHOW_PLACEHOLDERS` |
 | Reply promise ("within one working day") | Used, kept in one constant `REPLY_PROMISE`. **Owner to confirm.** | `src/config/site.ts` |
 | Screenshots | Captured read-only from the live demo (Explore as Admin / Client) at 2x. Candidate screens left out because they show a real-looking phone number and email. | `scripts/capture-demo.cjs`, `scripts/optimize-shots.mjs` |
@@ -26,13 +27,13 @@ Last updated: 3 Dec 2026.
 | W1 | New standalone project: Next.js (App Router) + TypeScript strict + Tailwind 4, own folder, own git repo | done |
 | W2 | Brand tokens as CSS variables, `next/font` Inter + Instrument Serif, logo components (mark, glyph, lockup) | done |
 | W3 | Demo screenshots captured read-only at 2x, cropped, converted to WebP, checked for personal data | done |
-| W4 | One config file: `APP_URL`, `SHOW_PRICES`, contact, reply promise, consent text | done |
+| W4 | One config file: `SHOW_PRICES`, contact, reply promise, consent text | done |
 | W5 | Layout: skip link, header (transparent then frosted after 40px), footer, Lenis smooth scroll, scroll reveals, page fade | done |
 | W6 | Hero: glyph roots draw on, leaves open in sequence, breathing glow, mouse parallax, dashboard frame rising in | done |
 | W7 | Problem strip | done |
 | W8 | Pinned "banyan grows as you scroll" section (GSAP ScrollTrigger scrub, progress dots, stacked on phones) | done |
 | W9 | Bento feature grid (glass cards, hover tilt, light sweep, screenshot swap) | done |
-| W10 | "See it live" demo band (sequenced screenshots, live demo button, product-fact counters) | done |
+| W10 | "See it live" demo band (sequenced screenshots, "Book a walkthrough", product-fact counters) | done |
 | W11 | Built for India | done |
 | W12 | Who it is for (three cards, exact about multi-branch) | done |
 | W13 | Pricing teaser and `/pricing` behind `SHOW_PRICES` | done |
@@ -65,4 +66,4 @@ Last updated: 3 Dec 2026.
 8. Supply real testimonials and client names when you have them (placeholder component is `ProofPlaceholder`).
 9. Check the live demo wording: the demo now shows "Import from a file" on Candidates and People, while the brief says there is no spreadsheet import. The site follows the brief. Tell me if that has changed.
 10. Push to GitHub: this session could not push to `iamhawkwolf/banyanroot-website` (no push access for the connected account). The work is committed locally; push it from the unzipped project, or give the Claude GitHub App access to that repository and ask again.
-11. Domain: when you have one, set `NEXT_PUBLIC_SITE_URL`; later move the app to `app.<domain>` and change `APP_URL`.
+11. Domain: when you have one, set `NEXT_PUBLIC_SITE_URL`.

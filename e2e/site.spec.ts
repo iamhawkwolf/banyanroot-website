@@ -62,16 +62,11 @@ test("SEO files: sitemap, robots, social images, structured data", async ({ requ
   await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute("content", "summary_large_image");
 });
 
-test("every link to the product app opens in a new tab and goes through the one constant", async ({ page }) => {
-  await page.goto("/");
-  const hrefs = await page.locator('a[href*="vercel.app"]').evaluateAll((as) =>
-    as.map((a) => [(a as HTMLAnchorElement).href, (a as HTMLAnchorElement).target, (a as HTMLAnchorElement).rel]),
-  );
-  expect(hrefs.length).toBeGreaterThan(3);
-  for (const [href, target, rel] of hrefs) {
-    expect(href).toBe("https://banayanroot.vercel.app/");
-    expect(target).toBe("_blank");
-    expect(rel).toContain("noopener");
+test("no page links to the product demo: the demo is given out through the form", async ({ page }) => {
+  for (const path of ["/", "/pricing", "/contact", "/privacy", "/terms"]) {
+    await page.goto(path);
+    expect(await page.locator('a[href*="vercel.app"]').count(), path).toBe(0);
+    await expect(page.getByText(/live demo|explore as admin|no sign-up/i)).toHaveCount(0);
   }
 });
 

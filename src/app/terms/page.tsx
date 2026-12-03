@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/page-hero";
-import { APP_URL } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Terms",
-  description: "The terms for using the Banyanroot website and its live demo.",
+  description: "The terms for using the Banyanroot website and any demo we give you.",
   alternates: { canonical: "/terms" },
 };
 
@@ -25,9 +24,9 @@ export default function TermsPage() {
               form to ask us about the product. Please give true details when you do.
             </p>
 
-            <h2>The live demo</h2>
+            <h2>The demo</h2>
             <p>
-              The <a href={APP_URL} target="_blank" rel="noopener">live demo</a> is for looking around. It holds sample
+              If we give you access to a demo, it is for looking around. It holds sample
               data only, it may be reset at any time, and it is provided as it is. Please do not enter real personal
               details, passwords or confidential information into it. Nothing in the demo is sent by email or WhatsApp.
             </p>

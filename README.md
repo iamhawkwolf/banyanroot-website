@@ -1,7 +1,7 @@
 # Banyanroot website
 
 The marketing site for Banyanroot. Next.js (App Router), TypeScript strict, Tailwind 4, Motion, GSAP ScrollTrigger, Lenis.
-Separate from the product app: it only links to the live demo (`APP_URL` in `src/config/site.ts`).
+Separate from the product app: it has no link to the demo: the owner gives the demo to people who send the enquiry form.
 
 Routes: `/`, `/pricing`, `/contact`, `/privacy`, `/terms`, plus `POST /api/lead`.
 

@@ -1,9 +1,7 @@
 /**
  * One place for everything the owner may want to change.
- * Every link to the product app goes through APP_URL: when the app moves to
- * app.<domain>, change this one line.
+ * The site deliberately has no link to the product demo: the owner gives the demo to people who send the enquiry form.
  */
-export const APP_URL = "https://banayanroot.vercel.app";
 
 export const SITE_NAME = "Banyanroot";
 export const SITE_TAGLINE = "HR consultancy, one login.";
@@ -42,7 +40,7 @@ export const CONSENT_VERSION = "2026-12-03";
 export const NAV_LINKS = [
   { label: "Platform", href: "/#platform" },
   { label: "Features", href: "/#features" },
-  { label: "Live demo", href: "/#demo" },
+  { label: "See it", href: "/#demo" },
   { label: "Pricing", href: "/pricing" },
   { label: "FAQ", href: "/#faq" },
 ] as const;

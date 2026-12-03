@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Logo } from "./logo";
-import { APP_URL, CONTACT_EMAIL, NAV_LINKS, WHATSAPP_NUMBER } from "@/config/site";
+import { CONTACT_EMAIL, NAV_LINKS, WHATSAPP_NUMBER } from "@/config/site";
 
 export function Footer() {
   return (
@@ -57,12 +57,6 @@ export function Footer() {
           <h2 className="eyebrow">Good to know</h2>
           <ul className="mt-5 space-y-3 text-[0.9375rem]">
             <li>
-              <a className="text-white/80 hover:text-white" href={APP_URL} target="_blank" rel="noopener">
-                Live demo (no sign-up)
-                <span className="sr-only"> (opens in a new tab)</span>
-              </a>
-            </li>
-            <li>
               <Link className="text-white/80 hover:text-white" href="/privacy">
                 Privacy
               </Link>
@@ -78,7 +72,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="wrap flex flex-col gap-2 py-6 text-sm text-white/60 md:flex-row md:justify-between">
           <p className="!text-white/60">© {new Date().getFullYear()} Banyanroot</p>
-          <p className="!text-white/60">The demo uses sample data only.</p>
+          <p className="!text-white/60">Product screens shown use sample data only.</p>
         </div>
       </div>
     </footer>

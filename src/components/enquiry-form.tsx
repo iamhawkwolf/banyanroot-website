@@ -16,7 +16,7 @@ import {
   normalizeIndianPhone,
   type LeadInput,
 } from "@/lib/lead-schema";
-import { APP_URL, CONTACT_EMAIL, REPLY_PROMISE, WHATSAPP_NUMBER } from "@/config/site";
+import { CONTACT_EMAIL, REPLY_PROMISE, WHATSAPP_NUMBER } from "@/config/site";
 
 type Status = "idle" | "submitting" | "ticking" | "success" | "fallback";
 
@@ -202,10 +202,6 @@ export function EnquiryForm({ source = "form" }: { source?: string }) {
                 We have your enquiry. {REPLY_PROMISE}
               </p>
               <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-                <a href={APP_URL} target="_blank" rel="noopener" className="btn btn-primary-light">
-                  Try the live demo while you wait
-                  <span className="sr-only">(opens in a new tab)</span>
-                </a>
                 <button type="button" onClick={startOver} className="btn btn-quiet">
                   Send another enquiry
                 </button>

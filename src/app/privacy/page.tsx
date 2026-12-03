@@ -88,9 +88,9 @@ export default function PrivacyPage() {
               can also withdraw your consent. Write to us at {reach} and we will act on it.
             </p>
 
-            <h2>The live demo</h2>
+            <h2>The demo</h2>
             <p>
-              The demo at the link on this site holds sample data only. Please do not type real personal details into it.
+              Any demo we give you holds sample data only. Please do not type real personal details into it.
             </p>
 
             <h2>Children</h2>

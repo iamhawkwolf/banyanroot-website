@@ -1,12 +1,12 @@
 import Image from "next/image";
 import type { Shot } from "@/config/content";
 
-/** A product screenshot inside a browser-window frame. The dots and address are decoration. */
+/** A product screenshot inside a browser-window frame. The dots and title are decoration. */
 export function BrowserFrame({
   shot,
   priority = false,
   sizes = "(min-width: 1024px) 1000px, 100vw",
-  url = "banayanroot.vercel.app/app",
+  url = "Banyanroot",
   className = "",
   imgClassName = "",
 }: {

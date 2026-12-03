@@ -3,10 +3,10 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ArrowUpRight, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Logo } from "./logo";
 import { Magnetic } from "./magnetic";
-import { APP_URL, FORM_ANCHOR, NAV_LINKS } from "@/config/site";
+import { FORM_ANCHOR, NAV_LINKS } from "@/config/site";
 
 export function Header() {
   const pathname = usePathname();
@@ -58,16 +58,6 @@ export function Header() {
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">
-          <a
-            href={APP_URL}
-            target="_blank"
-            rel="noopener"
-            className="btn btn-ghost-dark min-h-11 px-5 text-[0.9375rem]"
-          >
-            Try the live demo
-            <ArrowUpRight size={16} aria-hidden="true" />
-            <span className="sr-only">(opens in a new tab)</span>
-          </a>
           <Magnetic>
             <Link href={bookHref} className="btn btn-primary min-h-11 px-5 text-[0.9375rem]">
               Book a walkthrough
@@ -105,11 +95,6 @@ export function Header() {
             <Link href={bookHref} onClick={() => setOpen(false)} className="btn btn-primary">
               Book a walkthrough
             </Link>
-            <a href={APP_URL} target="_blank" rel="noopener" className="btn btn-ghost-dark">
-              Try the live demo
-              <ArrowUpRight size={16} aria-hidden="true" />
-              <span className="sr-only">(opens in a new tab)</span>
-            </a>
           </div>
         </div>
       )}

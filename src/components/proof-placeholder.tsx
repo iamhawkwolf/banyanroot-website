@@ -13,7 +13,7 @@ export function ProofPlaceholder({ what = "Customer quote or client logos" }: { 
           <p className="eyebrow">Placeholder for the owner</p>
           <p className="mt-3 text-lg font-semibold">{what} go here.</p>
           <p className="mx-auto mt-2 max-w-xl text-[0.9375rem] text-ink-2">
-            Real proof only. Not shown on the production site. Until a customer agrees to be named, the live demo is the proof.
+            Real proof only. Not shown on the production site. Until a customer agrees to be named, a walkthrough is the proof.
           </p>
         </div>
       </div>
