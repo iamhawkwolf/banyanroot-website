@@ -41,3 +41,8 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .next-e2e
+
+# archives and test output
+*.zip
+/test-results/
+/playwright-report/
